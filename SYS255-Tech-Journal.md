@@ -17,3 +17,9 @@ Project 1: This project was generally straightforward. The only problem I encoun
 Project 2: All of the things we worked with in this lab was new to me, and it was interesting to learn about the process of setting up the server and the new users. I didn't run into any problems through this lab, so it was a breeze to finish and I am happy that I was able to get through it without any problems.
 
 Project 3:
+cd: This command is very useful, and not just for moving from one directory to another, but to flip from one side of a file system all the way to the other if you know what you are doing. Using .. after cd causes you to move up a directory, and is very useful for relative pathing around your Linux system. It can also be used on absolute pathing, but it does not matter much in that instance, because you are just switching up another directory while on the path to another.
+
+mkdir: This command has many uses, as it can make permanent or temporary changes to the file system of a Linux machine. If the active user needs a temporary place to store some files, or a point to mount a drive they can create that folder, and then remove it when it is no longer required. This command is also very important for setting up a file structure in your Linux machine, as you can modify where file paths lead.
+
+ls: This command is very useful for listing the contents of a directory, to find out what exactly is inside of the directory. With the correct modifiers to the command, you can also view permissions on all of the files, as well as secret files that start with a period.
+
