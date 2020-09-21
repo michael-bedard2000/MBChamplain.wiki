@@ -10,6 +10,8 @@ Project 02 DNS + ADDS Role - [Instructions](https://docs.google.com/document/d/1
 
 Project 03 Linux Lab - [Instructions](https://docs.google.com/document/d/125Ow1J6dk_h_MnZB4vrpCgLh4LokoBaU-RCKISzvHsY/edit#heading=h.ushyi0xuho4h)
 
+Project 04 DHCP Lab - [Instructions](https://docs.google.com/document/d/1xNNudD7ch0pSXqaX4MQz4uvHGico4nzwpXnDekzWbws/edit#heading=h.jo0guckl3mki)
+
 ***
 
 Project 1: This project was generally straightforward. The only problem I encountered was failing to save a critical save in my settings (my firewall was not set to LAN, and still set to WAN.) The directions led me through most of the lab and I didn't have any problems finishing the lab after I had solved the problem.
@@ -23,3 +25,9 @@ mkdir: This command has many uses, as it can make permanent or temporary changes
 
 ls: This command is very useful for listing the contents of a directory, to find out what exactly is inside of the directory. With the correct modifiers to the command, you can also view permissions on all of the files, as well as secret files that start with a period.
 
+Project 4:
+DHCP Discovery: The client sounds out the discovery message first to the network using the destination address 255.255.255.255 or a specific broadcast address. If the client is set up to the same network the server may grant the request.
+
+DHCP Request: This is the third message sent in the DHCP DORA protocol after the offer. This message is also sent from the client, and it follows the offer message sent by the server. This message is used to request an IP from the servers, and multiple requests will be taken, but only one IP will be chosen.
+
+DHCP Acknowledgement: This is the final message sent by the server to the client. This has the server sending a packet to the client with the lease duration and any configuration information that the client might have requested.
