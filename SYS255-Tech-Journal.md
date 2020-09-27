@@ -12,6 +12,8 @@ Project 03 Linux Lab - [Instructions](https://docs.google.com/document/d/125Ow1J
 
 Project 04 DHCP Lab - [Instructions](https://docs.google.com/document/d/1xNNudD7ch0pSXqaX4MQz4uvHGico4nzwpXnDekzWbws/edit#heading=h.jo0guckl3mki)
 
+Project 05 File Permissions - [Instructions](https://docs.google.com/document/d/1shUNa0GhH5Ee-R3Shoi0IouLLZGigb63jaRysuhKMNk/edit)
+
 ***
 
 Project 1: This project was generally straightforward. The only problem I encountered was failing to save a critical save in my settings (my firewall was not set to LAN, and still set to WAN.) The directions led me through most of the lab and I didn't have any problems finishing the lab after I had solved the problem.
@@ -31,3 +33,12 @@ DHCP Discovery: The client sounds out the discovery message first to the network
 DHCP Request: This is the third message sent in the DHCP DORA protocol after the offer. This message is also sent from the client, and it follows the offer message sent by the server. This message is used to request an IP from the servers, and multiple requests will be taken, but only one IP will be chosen.
 
 DHCP Acknowledgement: This is the final message sent by the server to the client. This has the server sending a packet to the client with the lease duration and any configuration information that the client might have requested.
+
+Project 5: Below I will list the commands to create groups, add members to groups, and modify the rwx permissions of a file:
+groupadd: This command is used to create a group in bash. Example: (sudo groupadd test) would add a group named test.
+
+usermod: For the purpose of this project, we are using the usermod command to add a user to a group. Example: (sudo usermod -aG test michael) This command would add the user michael to the group test, along with any other groups they may be a part of.
+
+chgrp: This command is used to change the group of a file/directory in bash. Example: (sudo chgrp test /test) This would change the group permissions of the /test directory to be that of the test group instead of whatever group owned it before.
+
+chmod: This command is used to change the rwx permissions of a file. Example: (sudo chmod u+rwx,g+rw,o-rwx /test/test.txt) This would change the read-write permissions of the file test.txt to be read/write/execute for the owner, read/write for the group that has access to it and no permissions for anyone outside of the group/user. This command could also be executed as follows (sudo chmod 760 /test/test.txt).
