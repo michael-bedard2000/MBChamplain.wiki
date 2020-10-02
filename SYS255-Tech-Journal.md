@@ -14,6 +14,8 @@ Project 04 DHCP Lab - [Instructions](https://docs.google.com/document/d/1xNNudD7
 
 Project 05 File Permissions - [Instructions](https://docs.google.com/document/d/1shUNa0GhH5Ee-R3Shoi0IouLLZGigb63jaRysuhKMNk/edit)
 
+Project 6 ADDS Lab - [Instructions](https://docs.google.com/document/d/1x9crY4B8ykKc1JTd3JYN8G-cKPt9YJsb_GH1wrTxhoo/edit#heading=h.o4vpv673fhq)
+
 ***
 
 **Project 1**: This project was generally straightforward. The only problem I encountered was failing to save a critical save in my settings (my firewall was not set to LAN, and still set to WAN.) The directions led me through most of the lab and I didn't have any problems finishing the lab after I had solved the problem.
@@ -50,3 +52,7 @@ usermod: For the purpose of this project, we are using the usermod command to ad
 chgrp: This command is used to change the group of a file/directory in bash. Example: (sudo chgrp test /test) This would change the group permissions of the /test directory to be that of the test group instead of whatever group owned it before.
 
 chmod: This command is used to change the rwx permissions of a file. Example: (sudo chmod u+rwx,g+rw,o-rwx /test/test.txt) This would change the read-write permissions of the file test.txt to be read/write/execute for the owner, read/write for the group that has access to it and no permissions for anyone outside of the group/user. This command could also be executed as follows (sudo chmod 760 /test/test.txt).
+
+***
+
+**Project 6**: To prepare for the upcoming assessment, I will be reviewing all of the labs that we have done thus far, along with their counterpart homework assignments to make sure I know how to set up the network to the best of my ability. I will re-read through labs and refresh on some of the commands that we will be using for DHCP and SSH.
