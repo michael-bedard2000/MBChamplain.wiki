@@ -16,6 +16,8 @@ Project 05 File Permissions - [Instructions](https://docs.google.com/document/d/
 
 Project 6 ADDS Lab - [Instructions](https://docs.google.com/document/d/1x9crY4B8ykKc1JTd3JYN8G-cKPt9YJsb_GH1wrTxhoo/edit#heading=h.o4vpv673fhq)
 
+Project 7 Server Core/Remote Admin Lab - [Instructions](https://docs.google.com/document/d/1IhIrHa8C-i0TBCYNr-SZd7hZsu24WGMEzNHTdxwwRGI/edit)
+
 ***
 
 **Project 1**: This project was generally straightforward. The only problem I encountered was failing to save a critical save in my settings (my firewall was not set to LAN, and still set to WAN.) The directions led me through most of the lab and I didn't have any problems finishing the lab after I had solved the problem.
@@ -56,3 +58,17 @@ chmod: This command is used to change the rwx permissions of a file. Example: (s
 ***
 
 **Project 6**: To prepare for the upcoming assessment, I will be reviewing all of the labs that we have done thus far, along with their counterpart homework assignments to make sure I know how to set up the network to the best of my ability. I will re-read through labs and refresh on some of the commands that we will be using for DHCP and SSH.
+
+***
+
+**Project 7**: This is a tutorial on how to map a share to a drive using group policy.
+
+Step 1: Create and name the GPO in the area you want using Group Policy Management.
+
+Step 2: Configure the settings of the GPO under Drive Maps in the User Configuration, Preferences, and Windows Settings folders. 
+
+Step 3: Right-click and add a new Mapped Drive to the Drive Maps in the GPO, changing the location to where you want it to go (\\fs01-michael\sales for our case) and change the drive letter to the desired letter.
+
+Step 4: Next go to the common tab in the wizard and select the targeting button and target the OU that you want to have access to the new mapped drive (Sales-Users for us).
+
+Step 5: Restart the computer and log in as the desired user to see the new mapped drive.
