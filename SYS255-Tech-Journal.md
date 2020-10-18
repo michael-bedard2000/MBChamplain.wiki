@@ -69,6 +69,6 @@ Step 2: Configure the settings of the GPO under Drive Maps in the User Configura
 
 Step 3: Right-click and add a new Mapped Drive to the Drive Maps in the GPO, changing the location to where you want it to go (\\fs01-michael\sales for our case) and change the drive letter to the desired letter.
 
-Step 4: Next go to the common tab in the wizard and select the targeting button and target the OU that you want to have access to the new mapped drive (Sales-Users for us).
+Step 4: Next go to the common tab in the wizard and select the targeting button and target the OU that you want to have access to the new mapped drive (Users in SYS-255 for us).
 
 Step 5: Restart the computer and log in as the desired user to see the new mapped drive.
