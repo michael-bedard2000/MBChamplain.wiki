@@ -89,4 +89,20 @@ realm join --user=your-domain-admin-username@yourdomain.local yourdomain.local
 
 After this command is run (If it was successful) you should be a part of the domain and be able to login with all of your domain accounts on that Linux machine and it should show up in your AD under computers.
 
-_Apache Installation and Firewall Configuration_:
+_Apache Installation and Firewall Configuration_: To install an apache web server and get it up and running the following commands must be run in the following order:
+
+sudo yum install httpd
+
+systemctl start httpd
+
+ststemctl status httpd
+
+After these commands have been run (as long as no errors have occurred) you should have HTTP up and running and the next thing to do is to allow HTTP and HTTPS through the firewall. The following commands can be used:
+
+sudo firewall-cmd --permanent --add-service=http
+
+sudo firewall-cmd --permanent --add-service=https
+
+sudo firewall-cmd --reload
+
+After this your firewall should allow apache to reach outside of the server it is on and reach the other devices on your LAN in the web browser.
