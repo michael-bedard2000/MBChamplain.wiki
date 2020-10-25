@@ -18,6 +18,8 @@ Project 6 ADDS Lab - [Instructions](https://docs.google.com/document/d/1x9crY4B8
 
 Project 7 Server Core/Remote Admin Lab - [Instructions](https://docs.google.com/document/d/1IhIrHa8C-i0TBCYNr-SZd7hZsu24WGMEzNHTdxwwRGI/edit)
 
+Project 8 Apache Lab - [Instructions](https://docs.google.com/document/d/1Yf4omb9Pmdcs3XWryZQOPSbHlOEanyYGunWBrC2tSd4/edit#heading=h.v9ld94hqegi)
+
 ***
 
 **Project 1**: This project was generally straightforward. The only problem I encountered was failing to save a critical save in my settings (my firewall was not set to LAN, and still set to WAN.) The directions led me through most of the lab and I didn't have any problems finishing the lab after I had solved the problem.
@@ -72,3 +74,19 @@ Step 3: Right-click and add a new Mapped Drive to the Drive Maps in the GPO, cha
 Step 4: Next go to the common tab in the wizard and select the targeting button and target the OU that you want to have access to the new mapped drive (Users in SYS-255 for us).
 
 Step 5: Restart the computer and log in as the desired user to see the new mapped drive.
+
+***
+
+**Project 8**: This entry is split into two sections, one part on domain join in Linux and one part on Apache installation and firewall configuration.
+
+_Domain Join on Linux_: To join a domain on Linux you need to run the yum command as follows:
+
+sudo yum install realmd samba samba-common oddjob oddjob-mkhomedir sssd
+
+After this command, you run a command to realm join the machine to the domain as follows:
+
+realm join --user=your-domain-admin-username@yourdomain.local yourdomain.local
+
+After this command is run (If it was successful) you should be a part of the domain and be able to login with all of your domain accounts on that Linux machine and it should show up in your AD under computers.
+
+_Apache Installation and Firewall Configuration_:
