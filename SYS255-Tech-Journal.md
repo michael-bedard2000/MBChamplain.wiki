@@ -20,6 +20,8 @@ Project 7 Server Core/Remote Admin Lab - [Instructions](https://docs.google.com/
 
 Project 8 Apache Lab - [Instructions](https://docs.google.com/document/d/1Yf4omb9Pmdcs3XWryZQOPSbHlOEanyYGunWBrC2tSd4/edit#heading=h.v9ld94hqegi)
 
+Project 9 DHCP Down! - [Instructions](https://docs.google.com/document/d/1j-S2e_xc3PnS5tWoPWoPVyI8a6R67q-v5OEOiTrcJ4c/edit)
+
 ***
 
 **Project 1**: This project was generally straightforward. The only problem I encountered was failing to save a critical save in my settings (my firewall was not set to LAN, and still set to WAN.) The directions led me through most of the lab and I didn't have any problems finishing the lab after I had solved the problem.
@@ -106,3 +108,21 @@ sudo firewall-cmd --permanent --add-service=https
 sudo firewall-cmd --reload
 
 After this your firewall should allow apache to reach outside of the server it is on and reach the other devices on your LAN in the web browser.
+
+***
+
+**Project 9**: This entry into my tech journal will be about setting up a server on AD as a DHCP server if your current DHCP server goes down or you need one in general.
+
+The first thing you want to do is add roles and features in AD to your AD server itself, adding the DHCP manager feature so that your AD can manage DHCP for servers that are attached to it and gave the proper role.
+
+Next, you will want to add roles and features to your desired server (fs01-michael in this case) and add the DHCP server role to it.
+
+Once that has run, it will ask you for user credentials to validate the server so it can be used for DHCP (If the server is already validated, this step will say it failed, but you will still be able to set up your DHCP on that server).
+
+Next step is to open DHCP manager for your server that you just installed DHCP on and navigate to the IPV4 section, which will need a new scope to lease out IP addresses.
+
+The scope setup wizard will do most of the work for you, and all you need to do is apply the ranges and name of the scope (More important if there is multiple subnets on a network that all have their own scope).
+
+**Note: At the end of the wizard, it will ask for you to activate some options, and answering yes will fast track you to the end of this process, as it configures DNS and Default Gateway in the wizard. DO NOT FORGET TO INPUT THE DEFAULT GATEWAY AND DNS SERVER OR YOUR SYSTEM WILL NOT CONNECT TO THE INTERNET.**
+
+After your scope is set up with DNS and Default Gateway, you can now activate the scope and restart the PC's that should fall under the scope, deploying their new IP address to them. And then you are all done (barring any errors in the process. Google is your friend, not your foe).
